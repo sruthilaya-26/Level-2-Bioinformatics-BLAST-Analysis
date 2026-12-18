@@ -1,0 +1,11 @@
+rank,subject_accession,organism_annotation,percent_identity,alignment_length_bp,query_coverage_percent,e_value,bit_score,mismatches,gap_opens,annotation_note
+1,NR_024570.1,Escherichia coli strain U 5/41 (query/reference),100.0,1450,100.0,0.0,2667,0,0,Exact query/reference sequence; expected top self-match.
+2,NR_074902.1,Escherichia fergusonii ATCC 35469,99.242,1452,100.0,0.0,2625,9,2,Very close 16S rRNA match; different Escherichia species.
+3,NR_026331.1,Shigella flexneri ATCC 29903,99.237,1442,99.31,0.0,2606,9,2,Very close 16S rRNA match; Shigella species.
+4,NR_114042.1,Escherichia coli NBRC 102203,99.233,1434,98.76,0.0,2597,9,2,Very close match; another E. coli reference strain.
+5,NR_104826.1,Shigella sonnei CECT 4887,99.098,1441,99.24,0.0,2593,11,2,Very close 16S rRNA match; Shigella species.
+6,NR_114079.1,Escherichia fergusonii NBRC 102419,98.954,1434,98.76,0.0,2580,13,2,Very close 16S rRNA match; Escherichia species.
+7,NR_027549.1,Escherichia fergusonii ATCC 35469,99.089,1427,98.28,0.0,2569,11,2,Very close 16S rRNA match; Escherichia species.
+8,NR_104901.1,Shigella boydii strain P288,98.815,1434,98.76,0.0,2558,15,2,Very close 16S rRNA match; Shigella species.
+9,NR_119109.1,Pseudescherichia vulneris ATCC 33821,98.135,1448,99.72,0.0,2545,20,7,Close 16S rRNA match; related enteric bacterium.
+10,NR_136472.1,Escherichia marmotae HT073016,98.209,1452,100.0,0.0,2542,24,2,Close 16S rRNA match; related Escherichia species.

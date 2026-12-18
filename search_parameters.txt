@@ -1,0 +1,22 @@
+NCBI BLAST SEARCH PARAMETERS
+
+Search RID: JA950PJU016
+Query accession: NR_024570.1
+Query description: Escherichia coli strain U 5/41 16S ribosomal RNA, partial sequence
+Query length: 1,450 bp
+Program: BLASTN
+Search algorithm/mode: Megablast (shown on the BLAST submission page)
+Database: rRNA_typestrains/16S_ribosomal_RNA
+Database description: curated 16S rRNA type-strain database
+Search result date: 18 December 2026 (based on the session date)
+Returned hit table: 99 records in the supplied CSV
+Requested maximum target sequences: Not independently preserved in the exported CSV
+Expect threshold: Not independently preserved in the exported CSV
+Organism filter: No organism filter is evident in the supplied search setup
+Query sequence source: NCBI Nucleotide / RefSeq accession NR_024570.1
+
+Note:
+The exported Hit Table CSV does not contain every BLAST form setting. Values that
+cannot be confirmed from the saved report are explicitly marked as not preserved
+rather than guessed. The BLAST RID can be used to revisit the NCBI report while it
+remains available.
